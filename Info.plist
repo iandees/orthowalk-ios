@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>The camera photographs the ground to build your map. Photos stay on this iPhone unless you share them.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>GPS and the compass put your map in the right place. Your location stays on this iPhone unless you share the map or line it up with aerial imagery, which shows Esri the area you view.</string>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arkit</string>
+		<string>gps</string>
+		<string>magnetometer</string>
+	</array>
+</dict>
+</plist>
